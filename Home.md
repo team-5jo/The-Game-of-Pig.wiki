@@ -50,3 +50,7 @@
 - Instructions: 게임 규칙
 - 반응형 페이지  
   width 767px 이하일 때, Speed Control과 Computer Difficulty를 세로로 배치한다.
+
+# Use Case
+![image](https://user-images.githubusercontent.com/107878466/183852772-3a9f3c82-9d87-4238-a5d1-77b4ccb58500.png)
+
