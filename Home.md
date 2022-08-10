@@ -55,5 +55,7 @@
 ![image](https://user-images.githubusercontent.com/107878466/183852772-3a9f3c82-9d87-4238-a5d1-77b4ccb58500.png)
 
 # Design Prototype
-![image](https://user-images.githubusercontent.com/107878466/183858213-7c3beb59-8d09-492b-bd6d-02f1b37ba2c0.png)
+![image](https://user-images.githubusercontent.com/107878466/183858479-9f52834a-af3c-4f7d-81be-637e1f31f223.png)
+![image](https://user-images.githubusercontent.com/107878466/183858657-bcc5b98c-7730-4d95-b637-da2fcd8db461.png)
+
 
