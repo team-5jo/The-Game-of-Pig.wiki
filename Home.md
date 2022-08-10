@@ -54,3 +54,6 @@
 # Use Case
 ![image](https://user-images.githubusercontent.com/107878466/183852772-3a9f3c82-9d87-4238-a5d1-77b4ccb58500.png)
 
+# Design Prototype
+![image](https://user-images.githubusercontent.com/107878466/183858213-7c3beb59-8d09-492b-bd6d-02f1b37ba2c0.png)
+
