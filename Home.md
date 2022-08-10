@@ -56,7 +56,6 @@
 
 # Design Prototype
 ![image](https://user-images.githubusercontent.com/107878466/183858479-9f52834a-af3c-4f7d-81be-637e1f31f223.png)
-- 반응형 페이지  
 ![image](https://user-images.githubusercontent.com/107878466/183858657-bcc5b98c-7730-4d95-b637-da2fcd8db461.png)
 
 
